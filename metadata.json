@@ -1,0 +1,6 @@
+{
+  "name": "Resume Builder",
+  "description": "A clean, modern resume builder for college students and fresh graduates with live preview, two templates, browser auto-save, and PDF download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
